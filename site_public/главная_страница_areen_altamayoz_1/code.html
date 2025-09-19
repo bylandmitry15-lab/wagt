@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Areen Altamayoz - International Payments</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1193d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+            "text-light": "#101c22",
+            "text-dark": "#f6f7f8",
+            "text-muted-light": "#6b7280",
+            "text-muted-dark": "#9ca3af",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .hero-bg {
+      background-image: linear-gradient(rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnQFE-aP2RapKRfZA1fLO-9aLmknrJp0JQbCIa7W72h38yl4LVKFlj0SkMPK3fto2jXt4qPmjZGsGHzmsJlJFMqQfvO20oGvNVCik-ms4UBp8YP_7ELlx1awILUaOkQnSGmdR7TnnFuDkYYtu8QGJPM94ckX2jdHb-_yu6rhJczEngo4Tt7vAbpM7VPAVNi4t7b7zhbjnvIisLZGzciJU1pD_Uvp3By7mTpJWczcN9Kv1J0RGuuea159jzcmsLl3rzCCFTa4HEk28");
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="flex flex-col min-h-screen">
+<header class="bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-200 dark:border-gray-800">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center">
+<div class="flex-shrink-0 flex items-center gap-3">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill="currentColor" fill-rule="evenodd"></path>
+<path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+<span class="text-xl font-bold">Areen Altamayoz</span>
+</div>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-sm font-medium text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">О компании</a>
+<a class="text-sm font-medium text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Услуги</a>
+<a class="text-sm font-medium text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Тарифы</a>
+<a class="text-sm font-medium text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Контакты</a>
+</div>
+<div class="flex items-center">
+<a class="bg-primary text-white hover:bg-primary/90 focus:ring-4 focus:ring-primary/50 font-medium rounded-lg text-sm px-5 py-2.5 text-center transition-colors" href="#">Оставить заявку</a>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<section class="relative hero-bg bg-cover bg-center bg-no-repeat">
+<div class="absolute inset-0 bg-black/40"></div>
+<div class="relative container mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 lg:py-48 text-center text-white">
+<h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
+            Ваш надежный партнер для международных платежей
+          </h1>
+<p class="mt-6 max-w-2xl mx-auto text-lg leading-8 text-gray-200">
+            Оплачивайте любые инвойсы за границей по цене от 0,5%.
+          </p>
+<div class="mt-10 flex items-center justify-center gap-x-6">
+<a class="bg-primary text-white hover:bg-primary/90 focus:ring-4 focus:ring-primary/50 font-bold rounded-lg text-base px-8 py-4 transition-colors" href="#">Рассчитать стоимость</a>
+<a class="text-sm font-semibold leading-6 text-white" href="#">Подробнее <span aria-hidden="true">→</span></a>
+</div>
+</div>
+</section>
+<section class="bg-background-light dark:bg-background-dark py-16 sm:py-24">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="mx-auto max-w-2xl lg:text-center">
+<p class="text-3xl font-bold tracking-tight text-text-light dark:text-text-dark sm:text-4xl">Ключевые преимущества</p>
+<p class="mt-4 text-lg leading-8 text-text-muted-light dark:text-text-muted-dark">Наши услуги разработаны для максимальной скорости, удобства и безопасности ваших платежей.</p>
+</div>
+<div class="mx-auto mt-12 max-w-2xl sm:mt-16 lg:mt-20 lg:max-w-4xl">
+<dl class="grid max-w-xl grid-cols-1 gap-y-10 gap-x-8 lg:max-w-none lg:grid-cols-2 lg:gap-y-16">
+<div class="relative pl-16">
+<dt class="text-base font-semibold leading-7 text-text-light dark:text-text-dark">
+<div class="absolute top-0 left-0 flex h-10 w-10 items-center justify-center rounded-lg bg-primary">
+<svg aria-hidden="true" class="h-6 w-6 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+<path d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+                            Быстрое зачисление на расчетный счет
+                        </dt>
+<dd class="mt-2 text-base leading-7 text-text-muted-light dark:text-text-muted-dark">Мы гарантируем оперативную обработку и перевод средств, минимизируя время ожидания для вас и ваших партнеров.</dd>
+</div>
+<div class="relative pl-16">
+<dt class="text-base font-semibold leading-7 text-text-light dark:text-text-dark">
+<div class="absolute top-0 left-0 flex h-10 w-10 items-center justify-center rounded-lg bg-primary">
+<svg aria-hidden="true" class="h-6 w-6 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+<path d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.75A.75.75 0 013 4.5h.75m0 0h.75A.75.75 0 015.25 6v.75m0 0v.75a.75.75 0 01-.75.75h-.75a.75.75 0 01-.75-.75V7.5m1.5-1.5h.75A.75.75 0 016.75 6v.75M4.5 9v1.5m.75-1.5h.75a.75.75 0 01.75.75v.75m0 0a.75.75 0 01-.75.75h-.75a.75.75 0 01-.75-.75v-.75m-1.5 0h.75a.75.75 0 01.75.75v.75M3 12h18M3 15h18" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+                            Оплата в рублях без конвертации
+                        </dt>
+<dd class="mt-2 text-base leading-7 text-text-muted-light dark:text-text-muted-dark">Избегайте потерь на курсовых разницах. Вы платите в рублях, а ваш контрагент получает необходимую валюту по выгодному курсу.</dd>
+</div>
+</dl>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-background-light dark:bg-background-dark border-t border-gray-200 dark:border-gray-800">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="flex flex-col md:flex-row items-center justify-between">
+<div class="flex space-x-6 md:order-2">
+<a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-text-light dark:hover:text-text-dark transition-colors" href="#">Политика конфиденциальности</a>
+<a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-text-light dark:hover:text-text-dark transition-colors" href="#">Условия использования</a>
+</div>
+<div class="mt-4 md:mt-0 md:order-1">
+<p class="text-center text-sm text-text-muted-light dark:text-text-muted-dark">© 2023 Areen Altamayoz. Все права защищены.</p>
+</div>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>

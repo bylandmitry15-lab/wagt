@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope:wght@400;500;700;800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1193d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                        "foreground-light": "#111618",
+                        "foreground-dark": "#f6f7f8",
+                        "subtle-light": "#617c89",
+                        "subtle-dark": "#a0b1b9",
+                        "border-light": "#dbe2e6",
+                        "border-dark": "#2a3b43",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        };
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-foreground-light dark:text-foreground-dark">
+<div class="relative flex min-h-screen w-full flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-border-light dark:border-border-dark px-10 py-4">
+<div class="flex items-center gap-3">
+<div class="size-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill="currentColor" fill-rule="evenodd"></path>
+<path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold">Areen Altamayoz</h2>
+</div>
+<div class="flex flex-1 items-center justify-end gap-6">
+<nav class="flex items-center gap-6">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Главная</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Как это работает</a>
+<a class="text-sm font-medium text-primary" href="#">Поддержка</a>
+</nav>
+<button class="flex min-w-[84px] items-center justify-center rounded-full h-10 px-6 bg-primary/10 text-primary dark:bg-primary/20 text-sm font-bold hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<span>Войти</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA-xwXxgYPY4LWK3P91bRSs7OJkYQNwYkVyPUXDhPJXBLSkrkiclMtpNUHF0a_HUbjbtbBuohFFTa5n2dV27hprTQLdDTDnP1FThpicig7W2lf_S8hIozrPEtRZmTjz_TbGNo42zdjnheiCysCXb9I6EX6kfmCeTBgVspmq2xpPn7k6kpY0qH2E3OUq4kwg1C5tfJdv8qwuUmMalNR_EzX4iiXw2QTQOrfwGOXfBVr3fgzb8wKvbth1jNi7xqZ1ea2ZDSGXiGQb2uo");'></div>
+</div>
+</header>
+<main class="w-full max-w-4xl mx-auto px-4 py-12 md:py-16 lg:py-20">
+<div class="text-center mb-12">
+<h1 class="text-4xl md:text-5xl font-extrabold tracking-tight">Часто задаваемые вопросы</h1>
+<p class="mt-4 text-lg text-subtle-light dark:text-subtle-dark max-w-2xl mx-auto">Найдите ответы на свои вопросы о наших услугах по переводу платежей.</p>
+</div>
+<div class="mb-12">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-subtle-light dark:text-subtle-dark">search</span>
+<input class="w-full h-12 pl-12 pr-4 rounded-lg bg-white dark:bg-background-dark border border-border-light dark:border-border-dark focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-shadow" placeholder="Поиск по вопросам..." type="text"/>
+</div>
+</div>
+<div class="space-y-10">
+<section>
+<h2 class="text-2xl font-bold mb-6 pb-2 border-b border-border-light dark:border-border-dark">Общие вопросы</h2>
+<div class="space-y-4">
+<details class="group rounded-lg bg-white dark:bg-background-dark/50 border border-border-light dark:border-border-dark shadow-sm hover:shadow-md transition-all duration-300">
+<summary class="flex cursor-pointer items-center justify-between p-5 list-none">
+<span class="font-medium">Как пользоваться сервисом?</span>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-5 pb-5 text-subtle-light dark:text-subtle-dark">
+<p>Для начала использования сервисом вам необходимо зарегистрироваться и пройти верификацию. После чего вы сможете начать переводы.</p>
+</div>
+</details>
+<details class="group rounded-lg bg-white dark:bg-background-dark/50 border border-border-light dark:border-border-dark shadow-sm hover:shadow-md transition-all duration-300">
+<summary class="flex cursor-pointer items-center justify-between p-5 list-none">
+<span class="font-medium">Как происходит процесс оплаты?</span>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-5 pb-5 text-subtle-light dark:text-subtle-dark">
+<p>Вы можете оплатить заказ с помощью банковской карты или со счета в банке. Процесс полностью безопасен и зашифрован.</p>
+</div>
+</details>
+<details class="group rounded-lg bg-white dark:bg-background-dark/50 border border-border-light dark:border-border-dark shadow-sm hover:shadow-md transition-all duration-300">
+<summary class="flex cursor-pointer items-center justify-between p-5 list-none">
+<span class="font-medium">Какие меры безопасности применяются?</span>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-5 pb-5 text-subtle-light dark:text-subtle-dark">
+<p>Мы используем самые современные технологии шифрования и безопасности для защиты ваших данных и транзакций.</p>
+</div>
+</details>
+</div>
+</section>
+<section>
+<h2 class="text-2xl font-bold mb-6 pb-2 border-b border-border-light dark:border-border-dark">Процесс оплаты</h2>
+<div class="space-y-4">
+<details class="group rounded-lg bg-white dark:bg-background-dark/50 border border-border-light dark:border-border-dark shadow-sm hover:shadow-md transition-all duration-300">
+<summary class="flex cursor-pointer items-center justify-between p-5 list-none">
+<span class="font-medium">Как оплатить заказ?</span>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-5 pb-5 text-subtle-light dark:text-subtle-dark">
+<p>Вы можете оплатить заказ с помощью банковской карты или со счета в банке.</p>
+</div>
+</details>
+<details class="group rounded-lg bg-white dark:bg-background-dark/50 border border-border-light dark:border-border-dark shadow-sm hover:shadow-md transition-all duration-300">
+<summary class="flex cursor-pointer items-center justify-between p-5 list-none">
+<span class="font-medium">Как проверить статус платежа?</span>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-5 pb-5 text-subtle-light dark:text-subtle-dark">
+<p>Статус вашего платежа всегда доступен в личном кабинете в разделе "История операций".</p>
+</div>
+</details>
+<details class="group rounded-lg bg-white dark:bg-background-dark/50 border border-border-light dark:border-border-dark shadow-sm hover:shadow-md transition-all duration-300">
+<summary class="flex cursor-pointer items-center justify-between p-5 list-none">
+<span class="font-medium">Что делать, если платеж не прошел?</span>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-5 pb-5 text-subtle-light dark:text-subtle-dark">
+<p>Проверьте правильность введенных данных и наличие средств на счете. Если проблема не решена, обратитесь в нашу службу поддержки.</p>
+</div>
+</details>
+</div>
+</section>
+<section>
+<h2 class="text-2xl font-bold mb-6 pb-2 border-b border-border-light dark:border-border-dark">Комиссии</h2>
+<div class="space-y-4">
+<details class="group rounded-lg bg-white dark:bg-background-dark/50 border border-border-light dark:border-border-dark shadow-sm hover:shadow-md transition-all duration-300">
+<summary class="flex cursor-pointer items-center justify-between p-5 list-none">
+<span class="font-medium">Какие комиссии взимаются?</span>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-5 pb-5 text-subtle-light dark:text-subtle-dark">
+<p>Комиссия за перевод зависит от суммы и валюты перевода. Все комиссии прозрачно отображаются перед подтверждением платежа.</p>
+</div>
+</details>
+<details class="group rounded-lg bg-white dark:bg-background-dark/50 border border-border-light dark:border-border-dark shadow-sm hover:shadow-md transition-all duration-300">
+<summary class="flex cursor-pointer items-center justify-between p-5 list-none">
+<span class="font-medium">Есть ли скрытые платежи?</span>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-5 pb-5 text-subtle-light dark:text-subtle-dark">
+<p>Нет, мы придерживаемся политики полной прозрачности. Все возможные сборы будут указаны до совершения транзакции.</p>
+</div>
+</details>
+<details class="group rounded-lg bg-white dark:bg-background-dark/50 border border-border-light dark:border-border-dark shadow-sm hover:shadow-md transition-all duration-300">
+<summary class="flex cursor-pointer items-center justify-between p-5 list-none">
+<span class="font-medium">Как рассчитывается комиссия?</span>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-5 pb-5 text-subtle-light dark:text-subtle-dark">
+<p>Комиссия рассчитывается как процент от суммы перевода. Конкретный процент зависит от страны получателя и выбранного способа оплаты.</p>
+</div>
+</details>
+</div>
+</section>
+</div>
+</main>
+</div>
+
+</body></html>

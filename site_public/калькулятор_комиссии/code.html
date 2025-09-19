@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Areen Altamayoz - Калькулятор комиссии</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1193d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .form-select {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+            background-position: right 0.5rem center;
+            background-repeat: no-repeat;
+            background-size: 1.5em 1.5em;
+            padding-right: 2.5rem;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col min-h-screen">
+<header class="bg-white dark:bg-background-dark/50 border-b border-gray-200 dark:border-gray-800 shadow-sm">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-4">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill="currentColor" fill-rule="evenodd"></path>
+<path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">Areen Altamayoz</h1>
+</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">О компании</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Услуги</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Тарифы</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Контакты</a>
+</nav>
+<div class="flex items-center">
+<button class="bg-primary/20 dark:bg-primary/30 text-primary dark:text-white font-bold py-2 px-4 rounded-lg text-sm hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">
+                            Войти
+                        </button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-md space-y-8">
+<div>
+<h2 class="mt-6 text-center text-3xl font-extrabold text-gray-900 dark:text-white">Калькулятор комиссии</h2>
+<p class="mt-2 text-center text-sm text-gray-600 dark:text-gray-400">
+                        Рассчитайте стоимость вашего международного платежа
+                    </p>
+</div>
+<div class="bg-white dark:bg-background-dark/50 p-8 rounded-xl shadow-lg space-y-6">
+<div class="space-y-4">
+<div>
+<label class="sr-only" for="amount">Сумма перевода</label>
+<div class="relative">
+<input class="appearance-none block w-full px-4 py-3 border border-gray-300 dark:border-gray-700 rounded-lg bg-transparent text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:ring-primary focus:border-primary sm:text-sm" id="amount" name="amount" placeholder="Сумма перевода" type="number"/>
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
+<span class="text-gray-500 sm:text-sm">RUB</span>
+</div>
+</div>
+</div>
+<div>
+<label class="sr-only" for="from_currency">Валюта отправления</label>
+<select class="form-select appearance-none block w-full px-4 py-3 border border-gray-300 dark:border-gray-700 rounded-lg bg-transparent text-gray-900 dark:text-white focus:outline-none focus:ring-primary focus:border-primary sm:text-sm" id="from_currency" name="from_currency">
+<option>Российский рубль (RUB)</option>
+<option>Доллар США (USD)</option>
+<option>Евро (EUR)</option>
+</select>
+</div>
+<div>
+<label class="sr-only" for="to_currency">Валюта получения</label>
+<select class="form-select appearance-none block w-full px-4 py-3 border border-gray-300 dark:border-gray-700 rounded-lg bg-transparent text-gray-900 dark:text-white focus:outline-none focus:ring-primary focus:border-primary sm:text-sm" id="to_currency" name="to_currency">
+<option>Турецкая лира (TRY)</option>
+<option>Дирхам ОАЭ (AED)</option>
+<option>Китайский юань (CNY)</option>
+</select>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-4 rounded-lg space-y-2">
+<div class="flex justify-between text-sm text-gray-600 dark:text-gray-400">
+<span>Комиссия (от 0,5%):</span>
+<span class="font-medium text-gray-800 dark:text-gray-200">50.00 RUB</span>
+</div>
+<div class="flex justify-between font-bold text-gray-900 dark:text-white text-lg">
+<span>Итого к оплате:</span>
+<span>10,050.00 RUB</span>
+</div>
+</div>
+<p class="text-xs text-center text-gray-500 dark:text-gray-400">
+                        Комиссия формируется в зависимости от суммы перевода и выбранной валюты. Мы предлагаем выгодные условия и быструю обработку платежей.
+                    </p>
+<div>
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-sm font-bold text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary dark:focus:ring-offset-background-dark transition-colors" type="submit">
+                            Рассчитать
+                        </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+
+<!-- === Commission Calculator (Injected) === -->
+<section class="max-w-3xl mx-auto p-6 mt-10 bg-white/70 dark:bg-slate-900/50 rounded-2xl shadow">
+  <h2 class="text-2xl font-semibold mb-4">Калькулятор комиссии</h2>
+  <form class="space-y-5" id="commissionForm">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="md:col-span-2">
+        <label class="block text-sm mb-1" for="amount">Сумма перевода</label>
+        <input id="amount" name="amount" type="number" step="0.01" min="0" class="w-full rounded-xl border px-3 py-2" placeholder="1000" required />
+      </div>
+      <div>
+        <label class="block text-sm mb-1" for="currency">Валюта</label>
+        <select id="currency" name="currency" class="w-full rounded-xl border px-3 py-2">
+          <option value="USD" selected>USD</option>
+          <option value="EUR">EUR</option>
+          <option value="AED">AED</option>
+          <option value="RUB">RUB</option>
+        </select>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div>
+        <label class="block text-sm mb-1" for="speed">Скорость</label>
+        <select id="speed" name="speed" class="w-full rounded-xl border px-3 py-2">
+          <option value="">Стандарт</option>
+          <option value="express">Экспресс</option>
+        </select>
+      </div>
+    </div>
+    <div class="flex items-center gap-3">
+      <button type="button" id="calcBtn" class="px-5 py-2 rounded-xl bg-black text-white dark:bg-white dark:text-black hover:opacity-90">Рассчитать</button>
+      <span id="calcStatus" class="text-sm"></span>
+    </div>
+    <div class="calc-result mt-4 p-4 rounded-xl border"></div>
+  </form>
+</section>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const form = document.getElementById('commissionForm');
+  const btn = document.getElementById('calcBtn');
+  const box = document.querySelector('.calc-result');
+  const status = document.getElementById('calcStatus');
+  if (!form || !btn || !box) return;
+
+  async function recalc() {
+    status.textContent = 'Считаем...';
+    const payload = {
+      amount: parseFloat(form.amount.value || '0'),
+      currency: (form.currency.value || 'USD').toUpperCase(),
+      speed: (form.speed.value || '').toLowerCase()
+    };
+    if (!payload.amount || payload.amount <= 0) {
+      box.textContent = 'Введите корректную сумму.';
+      status.textContent = '';
+      return;
+    }
+    try {
+      const res = await fetch('/api/commission', {
+        method: 'POST',
+        headers: {'Content-Type':'application/json'},
+        body: JSON.stringify(payload)
+      });
+      const j = await res.json();
+      if (res.ok && j && j.total !== undefined) {
+        box.innerHTML = `
+          <div class="space-y-1">
+            <div>Комиссия: <b>${j.fee} ${j.currency}</b> (${j.fee_percent}%)</div>
+            <div>Итого к оплате: <b>${j.total} ${j.currency}</b></div>
+            <details class="mt-2">
+              <summary class="cursor-pointer">Детализация</summary>
+              <ul class="list-disc ml-5 mt-2">
+                <li>Фиксированная часть: ${j.breakdown.base_fee}</li>
+                <li>Процентная часть: ${j.breakdown.percent_fee}</li>
+                <li>Экспресс-доплата: ${j.breakdown.express_extra}</li>
+                <li>Минимальная комиссия: ${j.breakdown.min_fee}</li>
+              </ul>
+            </details>
+          </div>
+        `;
+      } else {
+        box.textContent = j?.detail || 'Не удалось посчитать.';
+      }
+    } catch (e) {
+      box.textContent = 'Ошибка запроса.';
+    } finally {
+      status.textContent = '';
+    }
+  }
+
+  btn.addEventListener('click', recalc);
+});
+</script>
+<!-- === End Commission Calculator === -->
+
+</body></html>
